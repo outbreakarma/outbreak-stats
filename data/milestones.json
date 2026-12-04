@@ -1,6 +1,6 @@
 {
   "announced": {
-    "downloads": 50000,
+    "downloads": 60000,
     "servers": 300,
     "players": 500
   },
@@ -72,6 +72,13 @@
       "value": 50412,
       "snapshotUtc": "2026-11-13T11:13:05Z",
       "messageId": "1570760052535730276"
+    },
+    {
+      "metric": "downloads",
+      "threshold": 60000,
+      "value": 60025,
+      "snapshotUtc": "2026-12-04T19:09:27Z",
+      "messageId": "1578493843895099393"
     }
   ],
   "backfilled": true
