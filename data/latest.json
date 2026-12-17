@@ -1,5 +1,5 @@
 {
- "generatedUtc": "2026-12-17T15:42:30Z",
+ "generatedUtc": "2026-12-17T20:00:01Z",
  "source": {
   "name": "ReforgerMods.net",
   "url": "https://reforgermods.net",
@@ -8,9 +8,9 @@
   "creditLine": "Server counts, player exposure and mod rankings come from the ReforgerMods.net public API (reforgermods.net), an independent, community-run Arma Reforger stats service. Per-mod version and server-list detail for the tracked Project Outbreak add-ons comes from ArmaHQ (armahq.com). ArmaHqStats is not affiliated with ReforgerMods.net, ArmaHQ, or Bohemia Interactive."
  },
  "totals": {
-  "servers": 4335,
-  "players": 7915,
-  "uniqueMods": 18285
+  "servers": 4399,
+  "players": 12220,
+  "uniqueMods": 18421
  },
  "keyword": {
   "terms": [
@@ -18,140 +18,129 @@
   ],
   "label": "Zombie mods",
   "modCount": 43,
-  "serversTotal": 686,
-  "playersTotal": 622,
+  "serversTotal": 694,
+  "playersTotal": 1088,
   "mods": [
    {
     "modId": "622120A5448725E3",
     "name": "Bacon Zombies",
-    "servers": 253,
-    "players": 222,
+    "servers": 256,
+    "players": 383,
     "versions": {},
-    "globalRank": 208,
+    "globalRank": 209,
     "keywordRank": 1,
-    "shareOfKeywordServers": 0.3688,
+    "shareOfKeywordServers": 0.3689,
     "downloads": 118513
    },
    {
     "modId": "F1D4B9B5245B36ED",
     "name": "Project Outbreak Zombies",
-    "servers": 170,
-    "players": 123,
+    "servers": 172,
+    "players": 189,
     "versions": {},
-    "globalRank": 299,
+    "globalRank": 302,
     "keywordRank": 2,
     "shareOfKeywordServers": 0.2478,
-    "downloads": 65032
+    "downloads": 65289
    },
    {
     "modId": "297640FBAC0C46C3",
     "name": "Special Zombies and Creatures",
-    "servers": 62,
-    "players": 54,
+    "servers": 64,
+    "players": 94,
     "versions": {},
-    "globalRank": 776,
+    "globalRank": 762,
     "keywordRank": 3,
-    "shareOfKeywordServers": 0.0904,
+    "shareOfKeywordServers": 0.0922,
     "downloads": 21730
    },
    {
     "modId": "69BD721866937F85",
     "name": "Special Zombies",
-    "servers": 60,
-    "players": 28,
+    "servers": 59,
+    "players": 66,
     "versions": {},
-    "globalRank": 803,
+    "globalRank": 830,
     "keywordRank": 4,
-    "shareOfKeywordServers": 0.0875,
-    "downloads": 43243
+    "shareOfKeywordServers": 0.085,
+    "downloads": 43339
    },
    {
     "modId": "66E35BC4A2D60E94",
     "name": "IC_zombie damage nerf",
-    "servers": 22,
-    "players": 35,
+    "servers": 23,
+    "players": 45,
     "versions": {},
-    "globalRank": 1852,
+    "globalRank": 1823,
     "keywordRank": 5,
-    "shareOfKeywordServers": 0.0321,
+    "shareOfKeywordServers": 0.0331,
     "downloads": 28144
+   },
+   {
+    "modId": "692172F6EADE0B44",
+    "name": "Ambient Zombies",
+    "servers": 12,
+    "players": 3,
+    "versions": {},
+    "globalRank": 3012,
+    "keywordRank": 6,
+    "shareOfKeywordServers": 0.0173,
+    "downloads": 12524
    },
    {
     "modId": "669D29B6A22342D0",
     "name": "ToH Zombie",
     "servers": 11,
-    "players": 50,
+    "players": 104,
     "versions": {},
-    "globalRank": 3048,
-    "keywordRank": 6,
-    "shareOfKeywordServers": 0.016,
-    "downloads": 117842
+    "globalRank": 3068,
+    "keywordRank": 7,
+    "shareOfKeywordServers": 0.0159,
+    "downloads": 117909
    },
    {
     "modId": "65F2F0F322747C37",
     "name": "Zombie Hive",
     "servers": 11,
-    "players": 1,
+    "players": 7,
     "versions": {},
-    "globalRank": 3189,
-    "keywordRank": 7,
-    "shareOfKeywordServers": 0.016,
-    "downloads": 34378
-   },
-   {
-    "modId": "692172F6EADE0B44",
-    "name": "Ambient Zombies",
-    "servers": 11,
-    "players": 0,
-    "versions": {},
-    "globalRank": 3191,
+    "globalRank": 3165,
     "keywordRank": 8,
-    "shareOfKeywordServers": 0.016,
-    "downloads": 12524
+    "shareOfKeywordServers": 0.0159,
+    "downloads": 34378
    },
    {
     "modId": "66EE4DB436E218F8",
     "name": "Zombie Sounds Remix",
     "servers": 10,
-    "players": 0,
+    "players": 6,
     "versions": {},
-    "globalRank": 3434,
+    "globalRank": 3352,
     "keywordRank": 9,
-    "shareOfKeywordServers": 0.0146,
+    "shareOfKeywordServers": 0.0144,
     "downloads": 49863
    },
    {
     "modId": "6A9E2C41D7B35F4D",
     "name": "Project outbreak zombie tweak",
-    "servers": 7,
-    "players": 0,
-    "versions": {},
-    "globalRank": 4320,
-    "keywordRank": 10,
-    "shareOfKeywordServers": 0.0102,
-    "downloads": 454
-   },
-   {
-    "modId": "6AB146139B6F19A0",
-    "name": "APOC Zombies",
-    "servers": 6,
+    "servers": 8,
     "players": 1,
     "versions": {},
-    "globalRank": 4615,
-    "keywordRank": 11,
-    "shareOfKeywordServers": 0.0087,
-    "downloads": 725
+    "globalRank": 3951,
+    "keywordRank": 10,
+    "shareOfKeywordServers": 0.0115,
+    "downloads": 454
    },
    {
     "modId": "69D64DF56E749CF9",
     "name": "Ambient Zombies Tweak",
     "servers": 6,
-    "players": 0,
+    "players": 2,
     "versions": {},
-    "globalRank": 4711,
-    "keywordRank": 12,
-    "shareOfKeywordServers": 0.0087,
-    "downloads": 3460
+    "globalRank": 4690,
+    "keywordRank": 11,
+    "shareOfKeywordServers": 0.0086,
+    "downloads": 3471
    },
    {
     "modId": "6AA4F08A7578BCD8",
@@ -159,63 +148,85 @@
     "servers": 6,
     "players": 0,
     "versions": {},
-    "globalRank": 4750,
-    "keywordRank": 13,
-    "shareOfKeywordServers": 0.0087,
+    "globalRank": 4796,
+    "keywordRank": 12,
+    "shareOfKeywordServers": 0.0086,
     "downloads": 269
-   },
-   {
-    "modId": "6A48CA4DE07124C4",
-    "name": "Zombie Ambient Horde",
-    "servers": 5,
-    "players": 2,
-    "versions": {},
-    "globalRank": 5182,
-    "keywordRank": 14,
-    "shareOfKeywordServers": 0.0073,
-    "downloads": 2269
    },
    {
     "modId": "6A16707A27B7B9E3",
     "name": "ambient zombies tweak tweaked",
     "servers": 5,
+    "players": 2,
+    "versions": {},
+    "globalRank": 5289,
+    "keywordRank": 13,
+    "shareOfKeywordServers": 0.0072,
+    "downloads": 1214
+   },
+   {
+    "modId": "6AB146139B6F19A0",
+    "name": "APOC Zombies",
+    "servers": 5,
+    "players": 1,
+    "versions": {},
+    "globalRank": 5324,
+    "keywordRank": 14,
+    "shareOfKeywordServers": 0.0072,
+    "downloads": 725
+   },
+   {
+    "modId": "6A48CA4DE07124C4",
+    "name": "Zombie Ambient Horde",
+    "servers": 5,
     "players": 0,
     "versions": {},
-    "globalRank": 5312,
+    "globalRank": 5553,
     "keywordRank": 15,
-    "shareOfKeywordServers": 0.0073,
-    "downloads": 1214
+    "shareOfKeywordServers": 0.0072,
+    "downloads": 2269
    },
    {
     "modId": "669D67EB93BF0F75",
     "name": "ReforgedZ_Zombies",
     "servers": 3,
-    "players": 48,
+    "players": 100,
     "versions": {},
-    "globalRank": 6667,
+    "globalRank": 6679,
     "keywordRank": 16,
-    "shareOfKeywordServers": 0.0044,
+    "shareOfKeywordServers": 0.0043,
     "downloads": 54682
    },
    {
     "modId": "6B0A2E03A5C1D7E9",
     "name": "NRP_zombies",
     "servers": 2,
-    "players": 23,
+    "players": 29,
     "versions": {},
-    "globalRank": 8398,
+    "globalRank": 8517,
     "keywordRank": 17,
     "shareOfKeywordServers": 0.0029,
     "downloads": 8
    },
    {
+    "modId": "F3365E6C2C14C9BE",
+    "name": "TADS Civilian Zombies",
+    "servers": 2,
+    "players": 2,
+    "versions": {},
+    "globalRank": 9327,
+    "keywordRank": 18,
+    "shareOfKeywordServers": 0.0029,
+    "downloads": 668
+   },
+   {
     "modId": "6A7C8D4D644D245A",
     "name": "The Last Exodus Zombie Turning",
     "servers": 2,
-    "players": 3,
+    "players": 2,
     "versions": {},
-    "globalRank": 8772,
-    "keywordRank": 18,
+    "globalRank": 9347,
+    "keywordRank": 19,
     "shareOfKeywordServers": 0.0029,
     "downloads": 685
    },
@@ -223,32 +234,32 @@
     "modId": "6A893C375779438E",
     "name": "The Last Exodus Zombies",
     "servers": 2,
-    "players": 3,
+    "players": 2,
     "versions": {},
-    "globalRank": 8773,
-    "keywordRank": 19,
+    "globalRank": 9348,
+    "keywordRank": 20,
     "shareOfKeywordServers": 0.0029,
     "downloads": 1442
    },
    {
-    "modId": "86CD16AC59CF1B12",
-    "name": "ECT - Zombie Everon",
+    "modId": "6A6B2BE0558DA3DF",
+    "name": "STW Zombies Spawner",
     "servers": 2,
     "players": 1,
     "versions": {},
-    "globalRank": 9132,
-    "keywordRank": 20,
+    "globalRank": 9624,
+    "keywordRank": 21,
     "shareOfKeywordServers": 0.0029,
-    "downloads": 18
+    "downloads": 287
    },
    {
     "modId": "8194928710FA4AA5",
     "name": "Ey Bacon Zombies Autostart",
     "servers": 2,
-    "players": 1,
+    "players": 0,
     "versions": {},
-    "globalRank": 9138,
-    "keywordRank": 21,
+    "globalRank": 10187,
+    "keywordRank": 22,
     "shareOfKeywordServers": 0.0029,
     "downloads": 33
    },
@@ -258,32 +269,10 @@
     "servers": 2,
     "players": 0,
     "versions": {},
-    "globalRank": 10017,
-    "keywordRank": 22,
-    "shareOfKeywordServers": 0.0029,
-    "downloads": 1827
-   },
-   {
-    "modId": "6A6B2BE0558DA3DF",
-    "name": "STW Zombies Spawner",
-    "servers": 2,
-    "players": 0,
-    "versions": {},
-    "globalRank": 10768,
+    "globalRank": 10284,
     "keywordRank": 23,
     "shareOfKeywordServers": 0.0029,
-    "downloads": 287
-   },
-   {
-    "modId": "F3365E6C2C14C9BE",
-    "name": "TADS Civilian Zombies",
-    "servers": 2,
-    "players": 0,
-    "versions": {},
-    "globalRank": 10796,
-    "keywordRank": 24,
-    "shareOfKeywordServers": 0.0029,
-    "downloads": 668
+    "downloads": 1827
    },
    {
     "modId": "1112C18A51DC6CBD",
@@ -291,8 +280,8 @@
     "servers": 2,
     "players": 0,
     "versions": {},
-    "globalRank": 10886,
-    "keywordRank": 25,
+    "globalRank": 11011,
+    "keywordRank": 24,
     "shareOfKeywordServers": 0.0029,
     "downloads": 375
    },
@@ -302,10 +291,21 @@
     "servers": 2,
     "players": 0,
     "versions": {},
-    "globalRank": 11008,
-    "keywordRank": 26,
+    "globalRank": 11114,
+    "keywordRank": 25,
     "shareOfKeywordServers": 0.0029,
     "downloads": 5
+   },
+   {
+    "modId": "694227A6B4413B11",
+    "name": "Zombie Survival Endless Waves",
+    "servers": 2,
+    "players": 0,
+    "versions": {},
+    "globalRank": 11115,
+    "keywordRank": 26,
+    "shareOfKeywordServers": 0.0029,
+    "downloads": 2323
    },
    {
     "modId": "69E6D67BF385A726",
@@ -313,32 +313,54 @@
     "servers": 2,
     "players": 0,
     "versions": {},
-    "globalRank": 11009,
+    "globalRank": 11116,
     "keywordRank": 27,
     "shareOfKeywordServers": 0.0029,
-    "downloads": 1714
+    "downloads": 1715
    },
    {
     "modId": "6A8498641E2363BE",
     "name": "RL_Zombie",
     "servers": 1,
-    "players": 26,
+    "players": 43,
     "versions": {},
-    "globalRank": 11172,
+    "globalRank": 11265,
     "keywordRank": 28,
-    "shareOfKeywordServers": 0.0015,
+    "shareOfKeywordServers": 0.0014,
     "downloads": 729
    },
    {
-    "modId": "1C1B1381168154C3",
-    "name": "HVKC Zombie Outbreak Systems",
+    "modId": "6969153A22A1BD00",
+    "name": "Pig Zombie",
     "servers": 1,
-    "players": 1,
+    "players": 2,
     "versions": {},
-    "globalRank": 12330,
+    "globalRank": 12524,
     "keywordRank": 29,
-    "shareOfKeywordServers": 0.0015,
+    "shareOfKeywordServers": 0.0014,
+    "downloads": 546
+   },
+   {
+    "modId": "6AE340A030758B97",
+    "name": "Project_Zombie",
+    "servers": 1,
+    "players": 2,
+    "versions": {},
+    "globalRank": 12527,
+    "keywordRank": 30,
+    "shareOfKeywordServers": 0.0014,
     "downloads": 9
+   },
+   {
+    "modId": "686F198A25247A94",
+    "name": "Zombie Sound",
+    "servers": 1,
+    "players": 2,
+    "versions": {},
+    "globalRank": 12584,
+    "keywordRank": 31,
+    "shareOfKeywordServers": 0.0014,
+    "downloads": 23941
    },
    {
     "modId": "695251829BB1DE3D",
@@ -346,10 +368,21 @@
     "servers": 1,
     "players": 0,
     "versions": {},
-    "globalRank": 13098,
-    "keywordRank": 30,
-    "shareOfKeywordServers": 0.0015,
+    "globalRank": 13568,
+    "keywordRank": 32,
+    "shareOfKeywordServers": 0.0014,
     "downloads": 2529
+   },
+   {
+    "modId": "86CD16AC59CF1B12",
+    "name": "ECT - Zombie Everon",
+    "servers": 1,
+    "players": 0,
+    "versions": {},
+    "globalRank": 14686,
+    "keywordRank": 33,
+    "shareOfKeywordServers": 0.0014,
+    "downloads": 18
    },
    {
     "modId": "6AB2F6F66770796D",
@@ -357,10 +390,21 @@
     "servers": 1,
     "players": 0,
     "versions": {},
-    "globalRank": 15042,
-    "keywordRank": 31,
-    "shareOfKeywordServers": 0.0015,
+    "globalRank": 15325,
+    "keywordRank": 34,
+    "shareOfKeywordServers": 0.0014,
     "downloads": 29
+   },
+   {
+    "modId": "1C1B1381168154C3",
+    "name": "HVKC Zombie Outbreak Systems",
+    "servers": 1,
+    "players": 0,
+    "versions": {},
+    "globalRank": 15471,
+    "keywordRank": 35,
+    "shareOfKeywordServers": 0.0014,
+    "downloads": 9
    },
    {
     "modId": "6266CADA25FA4771",
@@ -368,21 +412,10 @@
     "servers": 1,
     "players": 0,
     "versions": {},
-    "globalRank": 15462,
-    "keywordRank": 32,
-    "shareOfKeywordServers": 0.0015,
+    "globalRank": 15713,
+    "keywordRank": 36,
+    "shareOfKeywordServers": 0.0014,
     "downloads": 1058
-   },
-   {
-    "modId": "6969153A22A1BD00",
-    "name": "Pig Zombie",
-    "servers": 1,
-    "players": 0,
-    "versions": {},
-    "globalRank": 16485,
-    "keywordRank": 33,
-    "shareOfKeywordServers": 0.0015,
-    "downloads": 546
    },
    {
     "modId": "692176BA1E98A39A",
@@ -390,21 +423,10 @@
     "servers": 1,
     "players": 0,
     "versions": {},
-    "globalRank": 16595,
-    "keywordRank": 34,
-    "shareOfKeywordServers": 0.0015,
+    "globalRank": 16797,
+    "keywordRank": 37,
+    "shareOfKeywordServers": 0.0014,
     "downloads": 9182
-   },
-   {
-    "modId": "6AE340A030758B97",
-    "name": "Project_Zombie",
-    "servers": 1,
-    "players": 0,
-    "versions": {},
-    "globalRank": 16619,
-    "keywordRank": 35,
-    "shareOfKeywordServers": 0.0015,
-    "downloads": 9
    },
    {
     "modId": "697007F6ED285BF1",
@@ -412,9 +434,9 @@
     "servers": 1,
     "players": 0,
     "versions": {},
-    "globalRank": 16770,
-    "keywordRank": 36,
-    "shareOfKeywordServers": 0.0015,
+    "globalRank": 16960,
+    "keywordRank": 38,
+    "shareOfKeywordServers": 0.0014,
     "downloads": 15
    },
    {
@@ -423,9 +445,9 @@
     "servers": 1,
     "players": 0,
     "versions": {},
-    "globalRank": 17351,
-    "keywordRank": 37,
-    "shareOfKeywordServers": 0.0015,
+    "globalRank": 17540,
+    "keywordRank": 39,
+    "shareOfKeywordServers": 0.0014,
     "downloads": 2
    },
    {
@@ -434,9 +456,9 @@
     "servers": 1,
     "players": 0,
     "versions": {},
-    "globalRank": 18188,
-    "keywordRank": 38,
-    "shareOfKeywordServers": 0.0015,
+    "globalRank": 18350,
+    "keywordRank": 40,
+    "shareOfKeywordServers": 0.0014,
     "downloads": 239
    },
    {
@@ -445,10 +467,10 @@
     "servers": 1,
     "players": 0,
     "versions": {},
-    "globalRank": 18272,
-    "keywordRank": 39,
-    "shareOfKeywordServers": 0.0015,
-    "downloads": 6018
+    "globalRank": 18413,
+    "keywordRank": 41,
+    "shareOfKeywordServers": 0.0014,
+    "downloads": 6020
    },
    {
     "modId": "658524B433A25985",
@@ -456,32 +478,10 @@
     "servers": 1,
     "players": 0,
     "versions": {},
-    "globalRank": 18273,
-    "keywordRank": 40,
-    "shareOfKeywordServers": 0.0015,
-    "downloads": 796
-   },
-   {
-    "modId": "686F198A25247A94",
-    "name": "Zombie Sound",
-    "servers": 1,
-    "players": 0,
-    "versions": {},
-    "globalRank": 18274,
-    "keywordRank": 41,
-    "shareOfKeywordServers": 0.0015,
-    "downloads": 23941
-   },
-   {
-    "modId": "694227A6B4413B11",
-    "name": "Zombie Survival Endless Waves",
-    "servers": 1,
-    "players": 0,
-    "versions": {},
-    "globalRank": 18275,
+    "globalRank": 18414,
     "keywordRank": 42,
-    "shareOfKeywordServers": 0.0015,
-    "downloads": 2323
+    "shareOfKeywordServers": 0.0014,
+    "downloads": 796
    },
    {
     "modId": "693C66B84C33052F",
@@ -489,9 +489,9 @@
     "servers": 1,
     "players": 0,
     "versions": {},
-    "globalRank": 18276,
+    "globalRank": 18415,
     "keywordRank": 43,
-    "shareOfKeywordServers": 0.0015,
+    "shareOfKeywordServers": 0.0014,
     "downloads": 432
    }
   ]
@@ -505,30 +505,30 @@
    "flagship": true,
    "group": "outbreak",
    "name": "Project Outbreak Zombies",
-   "servers": 170,
-   "players": 123,
+   "servers": 172,
+   "players": 189,
    "versions": {
-    "2.4.44": 138,
-    "2.4.41": 13,
+    "2.4.44": 141,
     "2.4.43": 13,
+    "2.4.41": 12,
     "2.4.40": 3,
-    "2.4.42": 1,
     "2.3.0": 1,
+    "2.4.42": 1,
     "2.4.28": 1,
     "2.4.18": 1,
     "2.4.12": 1
    },
-   "globalRank": 299,
+   "globalRank": 302,
    "keywordRank": 2,
    "shareOfKeywordServers": 0.2478,
    "seen": true,
-   "capacity": 6373,
-   "serversWithPlayers": 26,
+   "capacity": 6406,
+   "serversWithPlayers": 30,
    "topServers": [
     {
      "id": "1f7b42a6-0856-4702-acc6-417784853a3d",
      "name": "[NA] [COC×PO] Outbreak Zombies & Creatures | discord.gg/driftusy",
-     "players": 35,
+     "players": 46,
      "limit": 64,
      "region": "NA",
      "version": "2.4.44",
@@ -539,9 +539,35 @@
      "modCount": 153
     },
     {
+     "id": "894ebe67-b9bc-4364-996f-f3f08ffff758",
+     "name": "ARMADAYZ OFFICIAL | SURVIVAL | PVPVE | TRADER | BASEBUILDING | MISSIONS",
+     "players": 23,
+     "limit": 40,
+     "region": "EU",
+     "version": "2.4.44",
+     "scenario": "ARMADAYZ",
+     "battlEye": true,
+     "password": false,
+     "official": false,
+     "modCount": 157
+    },
+    {
+     "id": "0528b3ab-d870-42c4-bb24-2f7bc7c9339b",
+     "name": "[EU] [COC×PO] Outbreak Zombies & Creatures | discord.gg/driftusy",
+     "players": 14,
+     "limit": 64,
+     "region": "EU",
+     "version": "2.4.44",
+     "scenario": "Project Outbreak Everdead",
+     "battlEye": true,
+     "password": false,
+     "official": false,
+     "modCount": 159
+    },
+    {
      "id": "da20816d-f843-4cc5-b0f8-0ba1adc46b1f",
      "name": "[RU] Neva Life RolePlay | Neva Life RP | NRP",
-     "players": 27,
+     "players": 13,
      "limit": 90,
      "region": "EU",
      "version": "2.4.44",
@@ -554,7 +580,7 @@
     {
      "id": "12a922ce-f064-49f0-a616-e3247bc68655",
      "name": "[EU](OFFICIAL) The Last Light | PvE · AI Missions · Bases | Trader| EVERON Dayz | ACTIVE ADMINS",
-     "players": 17,
+     "players": 10,
      "limit": 64,
      "region": "EU",
      "version": "2.4.44",
@@ -565,22 +591,9 @@
      "modCount": 178
     },
     {
-     "id": "894ebe67-b9bc-4364-996f-f3f08ffff758",
-     "name": "ARMADAYZ OFFICIAL | SURVIVAL | PVPVE | TRADER | BASEBUILDING | MISSIONS",
-     "players": 11,
-     "limit": 40,
-     "region": "EU",
-     "version": "2.4.44",
-     "scenario": "ARMADAYZ",
-     "battlEye": true,
-     "password": false,
-     "official": false,
-     "modCount": 157
-    },
-    {
      "id": "eed1798b-5063-46cc-a087-800d141a3d0f",
      "name": "GOLD - Driftwood Coast",
-     "players": 5,
+     "players": 8,
      "limit": 64,
      "region": "EU",
      "version": "2.4.44",
@@ -591,48 +604,9 @@
      "modCount": 122
     },
     {
-     "id": "0528b3ab-d870-42c4-bb24-2f7bc7c9339b",
-     "name": "[EU] [COC×PO] Outbreak Zombies & Creatures | discord.gg/driftusy",
-     "players": 5,
-     "limit": 64,
-     "region": "EU",
-     "version": "2.4.44",
-     "scenario": "Project Outbreak Everdead",
-     "battlEye": true,
-     "password": false,
-     "official": false,
-     "modCount": 159
-    },
-    {
-     "id": "3e793afa-b8be-431f-8ef4-6357a5fd36c4",
-     "name": "[FR] ABADDON TEST",
-     "players": 2,
-     "limit": 128,
-     "region": "EU",
-     "version": "2.4.44",
-     "scenario": "LUSHLAND",
-     "battlEye": true,
-     "password": true,
-     "official": false,
-     "modCount": 90
-    },
-    {
-     "id": "c60f06c6-e4b9-4279-9032-dd3467b41c50",
-     "name": "Dead Island DayZ",
-     "players": 2,
-     "limit": 64,
-     "region": "OCE",
-     "version": "2.4.44",
-     "scenario": "ARMADAYZ",
-     "battlEye": true,
-     "password": false,
-     "official": false,
-     "modCount": 207
-    },
-    {
      "id": "97b0fecd-f7bb-4ae5-9e12-66428528e051",
      "name": "UNSC FORWARD UNTO DAWN",
-     "players": 2,
+     "players": 7,
      "limit": 50,
      "region": "NA",
      "version": "2.4.44",
@@ -643,35 +617,22 @@
      "modCount": 81
     },
     {
-     "id": "4ca2501d-259c-4cbe-a98a-f9622783876b",
-     "name": "[UEC] Uxpeditionary command | MILSIM",
-     "players": 2,
-     "limit": 40,
-     "region": "NA",
-     "version": "2.4.44",
-     "scenario": "GameMaster Ruha",
-     "battlEye": true,
-     "password": true,
-     "official": false,
-     "modCount": 111
-    },
-    {
-     "id": "7fe2f083-edb5-4d51-958f-7c121259cb1d",
-     "name": "ZED PvE [Trader/Zombies/building/Casino/Pool/Fishing/rank/50k]",
-     "players": 2,
+     "id": "09df56b7-6d19-45d6-b743-20f27fe6e0d5",
+     "name": "Dawn of Lies | Open Beta Test Server",
+     "players": 5,
      "limit": 16,
      "region": "NA",
      "version": "2.4.44",
-     "scenario": "ARMADAYZ",
+     "scenario": "Everon Apocalypse PvE",
      "battlEye": true,
-     "password": true,
+     "password": false,
      "official": false,
-     "modCount": 172
+     "modCount": 56
     },
     {
      "id": "5fa03617-4159-4f31-84a4-41ef3fda8d2c",
      "name": "DREAMZ (3) | RENEGADE PROJECT: DEAD EVERON | PvPvE | DayZ • Trade • Build | dsc.gg/dreamzzz",
-     "players": 1,
+     "players": 4,
      "limit": 64,
      "region": "EU",
      "version": "2.4.44",
@@ -680,10 +641,49 @@
      "password": false,
      "official": false,
      "modCount": 104
+    },
+    {
+     "id": "3d3da977-da05-4aa3-aa67-799488614c68",
+     "name": "[RU] [MBiH] Squad server",
+     "players": 4,
+     "limit": 32,
+     "region": "EU",
+     "version": "2.4.44",
+     "scenario": "#AR-Editor_Mission_GM_Kolguyev_Name",
+     "battlEye": true,
+     "password": false,
+     "official": false,
+     "modCount": 148
+    },
+    {
+     "id": "801be5cf-0538-4f45-987f-19ff56828d64",
+     "name": "DOOM TROOPERZ | EVERON DAYZ | PVE | PVP ZONES | XP RANKS | TRADERS | BASES | SURVIVAL",
+     "players": 3,
+     "limit": 50,
+     "region": "EU",
+     "version": "2.4.44",
+     "scenario": "ARMADAYZ",
+     "battlEye": true,
+     "password": false,
+     "official": false,
+     "modCount": 236
+    },
+    {
+     "id": "365f8aed-7135-426e-9378-1b784d9e7e05",
+     "name": "Alexthisone23",
+     "players": 3,
+     "limit": 20,
+     "region": "NA",
+     "version": "2.4.44",
+     "scenario": "#AR-Editor_Mission_GM_Kolguyev_Name",
+     "battlEye": true,
+     "password": true,
+     "official": false,
+     "modCount": 33
     }
    ],
    "workshop": {
-    "downloads": 65032,
+    "downloads": 65289,
     "subscribers": 2,
     "rating": 0.96,
     "ratingCount": 120,
@@ -698,15 +698,9 @@
       "name": "Creature Melee AI"
      }
     ],
-    "rootDeployments": 20,
-    "dependencyDeployments": 150,
-    "playerHours7d": 21634,
-    "carried": [
-     "downloads",
-     "rootDeployments",
-     "dependencyDeployments",
-     "playerHours7d"
-    ]
+    "rootDeployments": 21,
+    "dependencyDeployments": 151,
+    "playerHours7d": 22306
    }
   },
   "7B763100BAFA1F9A": {
@@ -717,17 +711,17 @@
    "group": "outbreak",
    "name": "Project Outbreak Infection",
    "servers": 92,
-   "players": 84,
+   "players": 125,
    "versions": {
-    "1.4.9": 92,
+    "1.4.9": 93,
     "1.4.2": 1
    },
-   "globalRank": 559,
+   "globalRank": 562,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.1341,
+   "shareOfKeywordServers": 0.1326,
    "seen": true,
    "workshop": {
-    "downloads": 34056,
+    "downloads": 34200,
     "subscribers": 1,
     "rating": 0.97,
     "ratingCount": 32,
@@ -746,14 +740,9 @@
       "name": "Project Outbreak Zombies"
      }
     ],
-    "rootDeployments": 35,
+    "rootDeployments": 37,
     "dependencyDeployments": 55,
-    "playerHours7d": 15475,
-    "carried": [
-     "rootDeployments",
-     "dependencyDeployments",
-     "playerHours7d"
-    ]
+    "playerHours7d": 15877
    }
   },
   "6209E38AB237098E": {
@@ -763,14 +752,14 @@
    "channel": "production",
    "group": "outbreak",
    "name": "Project Outbreak Breach",
-   "servers": 45,
-   "players": 4,
+   "servers": 43,
+   "players": 8,
    "versions": {
-    "1.3.6": 45
+    "1.3.6": 43
    },
-   "globalRank": 1041,
+   "globalRank": 1106,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0656,
+   "shareOfKeywordServers": 0.062,
    "seen": true,
    "workshop": {
     "downloads": 18567,
@@ -792,14 +781,9 @@
       "name": "Project Outbreak Zombies"
      }
     ],
-    "rootDeployments": 31,
+    "rootDeployments": 30,
     "dependencyDeployments": 13,
-    "playerHours7d": 1463,
-    "carried": [
-     "rootDeployments",
-     "dependencyDeployments",
-     "playerHours7d"
-    ]
+    "playerHours7d": 1487
    }
   },
   "6B9BD0DA529C0D1E": {
@@ -809,15 +793,15 @@
    "channel": "production",
    "group": "outbreak",
    "name": "Project Outbreak Gadgets",
-   "servers": 32,
-   "players": 1,
+   "servers": 31,
+   "players": 5,
    "versions": {
-    "1.2.6": 31,
+    "1.2.6": 30,
     "1.2.4": 1
    },
-   "globalRank": 1430,
+   "globalRank": 1476,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0466,
+   "shareOfKeywordServers": 0.0447,
    "seen": true,
    "workshop": {
     "downloads": 9973,
@@ -841,12 +825,7 @@
     ],
     "rootDeployments": 20,
     "dependencyDeployments": 11,
-    "playerHours7d": 814,
-    "carried": [
-     "rootDeployments",
-     "dependencyDeployments",
-     "playerHours7d"
-    ]
+    "playerHours7d": 836
    }
   },
   "384E32C2A832444E": {
@@ -858,18 +837,18 @@
    "group": "outbreak",
    "name": "Project Outbreak Variety",
    "servers": 69,
-   "players": 57,
+   "players": 90,
    "versions": {
-    "1.2.8": 69,
+    "1.2.8": 68,
     "1.2.7": 1,
     "1.2.4": 1
    },
-   "globalRank": 718,
+   "globalRank": 724,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.1006,
+   "shareOfKeywordServers": 0.0994,
    "seen": true,
    "workshop": {
-    "downloads": 17903,
+    "downloads": 18010,
     "subscribers": 1,
     "rating": 1,
     "ratingCount": 23,
@@ -888,14 +867,9 @@
       "name": "Project Outbreak Zombies"
      }
     ],
-    "rootDeployments": 49,
+    "rootDeployments": 46,
     "dependencyDeployments": 23,
-    "playerHours7d": 11390,
-    "carried": [
-     "rootDeployments",
-     "dependencyDeployments",
-     "playerHours7d"
-    ]
+    "playerHours7d": 11639
    }
   },
   "297640FBAC0C46C3": {
@@ -906,17 +880,17 @@
    "publishedAt": "2026-09-27T05:02:57Z",
    "group": "outbreak",
    "name": "Special Zombies and Creatures",
-   "servers": 62,
-   "players": 54,
+   "servers": 64,
+   "players": 94,
    "versions": {
-    "1.1.10": 61,
+    "1.1.10": 62,
     "1.1.3": 1,
     "1.1.7": 1,
     "1.1.5": 1
    },
-   "globalRank": 776,
+   "globalRank": 762,
    "keywordRank": 3,
-   "shareOfKeywordServers": 0.0904,
+   "shareOfKeywordServers": 0.0922,
    "seen": true,
    "workshop": {
     "downloads": 21730,
@@ -938,9 +912,9 @@
       "name": "Project Outbreak Zombies"
      }
     ],
-    "rootDeployments": 46,
-    "dependencyDeployments": 16,
-    "playerHours7d": 11355
+    "rootDeployments": 47,
+    "dependencyDeployments": 17,
+    "playerHours7d": 11534
    }
   },
   "C74E92A1D8B3056F": {
@@ -951,16 +925,16 @@
    "group": "scenarios",
    "name": "Project Outbreak Everdead",
    "servers": 13,
-   "players": 46,
+   "players": 71,
    "versions": {
     "0.2.9": 13
    },
-   "globalRank": 2758,
+   "globalRank": 2754,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.019,
+   "shareOfKeywordServers": 0.0187,
    "seen": true,
    "workshop": {
-    "downloads": 4775,
+    "downloads": 4853,
     "subscribers": 0,
     "rating": 0,
     "ratingCount": 0,
@@ -987,14 +961,9 @@
       "name": "Project Outbreak Zombies"
      }
     ],
-    "rootDeployments": 6,
-    "dependencyDeployments": 7,
-    "playerHours7d": 7377,
-    "carried": [
-     "rootDeployments",
-     "dependencyDeployments",
-     "playerHours7d"
-    ]
+    "rootDeployments": 5,
+    "dependencyDeployments": 8,
+    "playerHours7d": 7619
    }
   },
   "D85F03B2E9C41670": {
@@ -1005,13 +974,13 @@
    "group": "scenarios",
    "name": "Everdead Creatures",
    "servers": 5,
-   "players": 1,
+   "players": 2,
    "versions": {
     "0.1.12": 5
    },
-   "globalRank": 5213,
+   "globalRank": 5298,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0073,
+   "shareOfKeywordServers": 0.0072,
    "seen": true,
    "workshop": {
     "downloads": 4675,
@@ -1045,14 +1014,9 @@
       "name": "Project Outbreak Zombies"
      }
     ],
-    "rootDeployments": 4,
+    "rootDeployments": 5,
     "dependencyDeployments": 0,
-    "playerHours7d": 3358,
-    "carried": [
-     "rootDeployments",
-     "dependencyDeployments",
-     "playerHours7d"
-    ]
+    "playerHours7d": 3203
    }
   },
   "9F4C28E1B6D03A57": {
@@ -1067,9 +1031,9 @@
    "versions": {
     "0.2.2": 3
    },
-   "globalRank": 7824,
+   "globalRank": 7981,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0044,
+   "shareOfKeywordServers": 0.0043,
    "seen": true,
    "workshop": {
     "downloads": 386,
@@ -1105,12 +1069,7 @@
     ],
     "rootDeployments": 1,
     "dependencyDeployments": 2,
-    "playerHours7d": 42,
-    "carried": [
-     "rootDeployments",
-     "dependencyDeployments",
-     "playerHours7d"
-    ]
+    "playerHours7d": 42
    }
   },
   "A3D7519E4B806C2F": {
@@ -1125,7 +1084,7 @@
    "versions": {
     "0.2.2": 2
    },
-   "globalRank": 9815,
+   "globalRank": 10090,
    "keywordRank": null,
    "shareOfKeywordServers": 0.0029,
    "seen": true,
@@ -1167,12 +1126,7 @@
     ],
     "rootDeployments": 1,
     "dependencyDeployments": 1,
-    "playerHours7d": 38,
-    "carried": [
-     "rootDeployments",
-     "dependencyDeployments",
-     "playerHours7d"
-    ]
+    "playerHours7d": 38
    }
   },
   "8EC181B175EA001E": {
@@ -1187,7 +1141,7 @@
    "versions": {
     "0.1.5": 2
    },
-   "globalRank": 10516,
+   "globalRank": 10684,
    "keywordRank": null,
    "shareOfKeywordServers": 0.0029,
    "seen": true,
@@ -1237,12 +1191,7 @@
     ],
     "rootDeployments": 1,
     "dependencyDeployments": 1,
-    "playerHours7d": 15,
-    "carried": [
-     "rootDeployments",
-     "dependencyDeployments",
-     "playerHours7d"
-    ]
+    "playerHours7d": 15
    }
   },
   "5FC1B956E75197FE": {
@@ -1257,9 +1206,9 @@
    "versions": {
     "0.1.2": 1
    },
-   "globalRank": 14149,
+   "globalRank": 14503,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0015,
+   "shareOfKeywordServers": 0.0014,
    "seen": true,
    "workshop": {
     "downloads": 52,
@@ -1336,7 +1285,7 @@
     "updatedAt": "2026-10-01T07:14:39Z",
     "summary": "A Zombie Apocalypse PvE Project Outbreakscenario on the Glenwood terrain.",
     "createdAt": "2026-09-22T02:24:31Z",
-    "sizeBytes": 10332521570,
+    "sizeBytes": 10332521512,
     "dependencies": [
      {
       "id": "4FD4A1BD550793F4",
@@ -1628,13 +1577,13 @@
    "group": "scenarios",
    "name": "Project Outbreak Deadwood Lite",
    "servers": 8,
-   "players": 0,
+   "players": 2,
    "versions": {
-    "0.2.12": 8
+    "0.2.12": 9
    },
-   "globalRank": 3938,
+   "globalRank": 3922,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0117,
+   "shareOfKeywordServers": 0.0115,
    "seen": true,
    "workshop": {
     "downloads": 2138,
@@ -1666,7 +1615,7 @@
     ],
     "rootDeployments": 4,
     "dependencyDeployments": 4,
-    "playerHours7d": 81
+    "playerHours7d": 86
    }
   },
   "0B4FB11C2012DC01": {
@@ -1681,7 +1630,7 @@
    "versions": {
     "0.2.2": 2
    },
-   "globalRank": 9816,
+   "globalRank": 10091,
    "keywordRank": null,
    "shareOfKeywordServers": 0.0029,
    "seen": true,
@@ -1734,9 +1683,9 @@
    "versions": {
     "0.1.5": 1
    },
-   "globalRank": 14963,
+   "globalRank": 15250,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0015,
+   "shareOfKeywordServers": 0.0014,
    "seen": true,
    "workshop": {
     "downloads": 889,
@@ -1766,17 +1715,17 @@
    "group": "creatures",
    "name": "Warbeasts",
    "servers": 16,
-   "players": 8,
+   "players": 25,
    "versions": {
-    "1.0.9": 15,
+    "1.0.9": 16,
     "1.0.8": 1
    },
-   "globalRank": 2414,
+   "globalRank": 2419,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0233,
+   "shareOfKeywordServers": 0.0231,
    "seen": true,
    "workshop": {
-    "downloads": 8506,
+    "downloads": 8555,
     "subscribers": 0,
     "rating": 1,
     "ratingCount": 11,
@@ -1793,7 +1742,7 @@
     ],
     "rootDeployments": 10,
     "dependencyDeployments": 6,
-    "playerHours7d": 9790
+    "playerHours7d": 9737
    }
   },
   "E1DCD3CAF138441C": {
@@ -1804,18 +1753,18 @@
    "group": "creatures",
    "name": "Eyekin",
    "servers": 18,
-   "players": 46,
+   "players": 69,
    "versions": {
-    "1.2.21": 13,
+    "1.2.21": 14,
     "1.2.20": 4,
     "1.2.12": 1
    },
-   "globalRank": 2177,
+   "globalRank": 2190,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0262,
+   "shareOfKeywordServers": 0.0259,
    "seen": true,
    "workshop": {
-    "downloads": 10880,
+    "downloads": 11008,
     "subscribers": 0,
     "rating": 1,
     "ratingCount": 10,
@@ -1832,7 +1781,7 @@
     ],
     "rootDeployments": 13,
     "dependencyDeployments": 5,
-    "playerHours7d": 8970
+    "playerHours7d": 9091
    }
   },
   "135E4CF7BBB94766": {
@@ -1841,14 +1790,14 @@
    "channel": "production",
    "group": "creatures",
    "name": "Maulkin",
-   "servers": 9,
+   "servers": 10,
    "players": 0,
    "versions": {
-    "0.1.2": 9
+    "0.1.2": 10
    },
-   "globalRank": 3655,
+   "globalRank": 3441,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0131,
+   "shareOfKeywordServers": 0.0144,
    "seen": true,
    "workshop": {
     "downloads": 1631,
@@ -1867,8 +1816,8 @@
      }
     ],
     "rootDeployments": 8,
-    "dependencyDeployments": 1,
-    "playerHours7d": 358
+    "dependencyDeployments": 2,
+    "playerHours7d": 352
    }
   },
   "0751D781B4F6F9BB": {
@@ -1880,14 +1829,14 @@
    "group": "creatures",
    "name": "Mushroom Rift",
    "servers": 12,
-   "players": 8,
+   "players": 19,
    "versions": {
     "0.1.13": 11,
     "0.1.4": 1
    },
-   "globalRank": 2940,
+   "globalRank": 2950,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0175,
+   "shareOfKeywordServers": 0.0173,
    "seen": true,
    "workshop": {
     "downloads": 9071,
@@ -1907,7 +1856,7 @@
     ],
     "rootDeployments": 8,
     "dependencyDeployments": 4,
-    "playerHours7d": 8589
+    "playerHours7d": 8532
    }
   },
   "E3617517555C481D": {
@@ -1919,16 +1868,16 @@
    "group": "creatures",
    "name": "Lumenkin",
    "servers": 23,
-   "players": 11,
+   "players": 23,
    "versions": {
     "0.1.10": 20,
     "0.1.6": 1,
-    "0.1.3": 1,
-    "0.1.4": 1
+    "0.1.4": 1,
+    "0.1.3": 1
    },
-   "globalRank": 1806,
+   "globalRank": 1836,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0335,
+   "shareOfKeywordServers": 0.0331,
    "seen": true,
    "workshop": {
     "downloads": 7930,
@@ -1946,14 +1895,9 @@
       "name": "Creature Melee AI"
      }
     ],
-    "rootDeployments": 16,
+    "rootDeployments": 17,
     "dependencyDeployments": 6,
-    "playerHours7d": 9912,
-    "carried": [
-     "rootDeployments",
-     "dependencyDeployments",
-     "playerHours7d"
-    ]
+    "playerHours7d": 9775
    }
   },
   "6443DC7DCCE347B6": {
@@ -1970,9 +1914,9 @@
     "0.1.6": 8,
     "0.1.5": 1
    },
-   "globalRank": 3666,
+   "globalRank": 3706,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0131,
+   "shareOfKeywordServers": 0.013,
    "seen": true,
    "workshop": {
     "downloads": 1401,
@@ -1992,7 +1936,7 @@
     ],
     "rootDeployments": 9,
     "dependencyDeployments": 0,
-    "playerHours7d": 474
+    "playerHours7d": 467
    }
   },
   "0C5BC5D358A14BF6": {
@@ -2003,18 +1947,18 @@
    "publishedAt": "2026-10-16T11:15:49.000Z",
    "group": "creatures",
    "name": "Werewolf",
-   "servers": 10,
-   "players": 1,
+   "servers": 11,
+   "players": 0,
    "versions": {
-    "0.1.5": 9,
+    "0.1.5": 10,
     "0.1.2": 1
    },
-   "globalRank": 3410,
+   "globalRank": 3230,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0146,
+   "shareOfKeywordServers": 0.0159,
    "seen": true,
    "workshop": {
-    "downloads": 1761,
+    "downloads": 1764,
     "subscribers": 0,
     "rating": 1,
     "ratingCount": 8,
@@ -2029,15 +1973,9 @@
       "name": "Creature Melee AI"
      }
     ],
-    "rootDeployments": 10,
+    "rootDeployments": 11,
     "dependencyDeployments": 0,
-    "playerHours7d": 684,
-    "carried": [
-     "downloads",
-     "rootDeployments",
-     "dependencyDeployments",
-     "playerHours7d"
-    ]
+    "playerHours7d": 688
    }
   },
   "FD246F60963E46D8": {
@@ -2049,14 +1987,14 @@
    "group": "creatures",
    "name": "Bigfoot",
    "servers": 5,
-   "players": 1,
+   "players": 0,
    "versions": {
     "0.1.7": 4,
     "0.1.3": 1
    },
-   "globalRank": 5198,
+   "globalRank": 5415,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0073,
+   "shareOfKeywordServers": 0.0072,
    "seen": true,
    "workshop": {
     "downloads": 1612,
@@ -2123,14 +2061,14 @@
    "group": "creatures",
    "name": "Grimdark Horde",
    "servers": 6,
-   "players": 0,
+   "players": 5,
    "versions": {
     "0.1.11": 5,
     "0.1.9": 1
    },
-   "globalRank": 4781,
+   "globalRank": 4590,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0087,
+   "shareOfKeywordServers": 0.0086,
    "seen": true,
    "workshop": {
     "downloads": 5084,
@@ -2154,7 +2092,7 @@
     ],
     "rootDeployments": 6,
     "dependencyDeployments": 0,
-    "playerHours7d": 1139
+    "playerHours7d": 1145
    }
   },
   "4FD4A1BD550793F4": {
@@ -2164,23 +2102,23 @@
    "channel": "production",
    "group": "tools",
    "name": "Creature Melee AI",
-   "servers": 199,
-   "players": 125,
+   "servers": 202,
+   "players": 204,
    "versions": {
-    "1.8.41": 159,
+    "1.8.41": 163,
     "1.8.40": 31,
     "1.8.39": 3,
     "1.8.38": 2,
-    "1.8.27": 1,
     "1.7.0": 1,
+    "1.8.27": 1,
     "1.8.31": 1,
     "1.8.22": 1,
-    "1.8.16": 1,
-    "1.8.19": 1
+    "1.8.19": 1,
+    "1.8.16": 1
    },
-   "globalRank": 252,
+   "globalRank": 250,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.2901,
+   "shareOfKeywordServers": 0.2911,
    "seen": true,
    "workshop": {
     "downloads": 85945,
@@ -2193,15 +2131,9 @@
     "createdAt": "2026-08-30T18:18:07Z",
     "sizeBytes": 13492469,
     "dependencies": [],
-    "rootDeployments": 14,
-    "dependencyDeployments": 187,
-    "playerHours7d": 25850,
-    "carried": [
-     "downloads",
-     "rootDeployments",
-     "dependencyDeployments",
-     "playerHours7d"
-    ]
+    "rootDeployments": 13,
+    "dependencyDeployments": 189,
+    "playerHours7d": 26526
    }
   },
   "40B5686CC205703A": {
@@ -2212,13 +2144,13 @@
    "group": "tools",
    "name": "AI Rearm",
    "servers": 9,
-   "players": 1,
+   "players": 2,
    "versions": {
     "1.0.2": 9
    },
-   "globalRank": 3584,
+   "globalRank": 3639,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0131,
+   "shareOfKeywordServers": 0.013,
    "seen": true,
    "workshop": {
     "downloads": 5676,
@@ -2233,7 +2165,7 @@
     "dependencies": [],
     "rootDeployments": 9,
     "dependencyDeployments": 0,
-    "playerHours7d": 993
+    "playerHours7d": 988
    }
   },
   "3CBDFAB9713149BE": {
@@ -2242,14 +2174,14 @@
    "channel": "production",
    "group": "tools",
    "name": "Military Crossbow",
-   "servers": 28,
-   "players": 9,
+   "servers": 29,
+   "players": 61,
    "versions": {
     "0.2.2": 29
    },
-   "globalRank": 1577,
+   "globalRank": 1519,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0408,
+   "shareOfKeywordServers": 0.0418,
    "seen": true,
    "workshop": {
     "downloads": 9960,
@@ -2262,9 +2194,9 @@
     "createdAt": "2026-10-07T09:20:39Z",
     "sizeBytes": 108988308,
     "dependencies": [],
-    "rootDeployments": 17,
-    "dependencyDeployments": 12,
-    "playerHours7d": 10414
+    "rootDeployments": 18,
+    "dependencyDeployments": 11,
+    "playerHours7d": 10487
    }
   },
   "9E4B2C7A1D5F8036": {
@@ -2278,9 +2210,9 @@
    "versions": {
     "0.1.3": 1
    },
-   "globalRank": 13377,
+   "globalRank": 13820,
    "keywordRank": null,
-   "shareOfKeywordServers": 0.0015,
+   "shareOfKeywordServers": 0.0014,
    "seen": true,
    "workshop": {
     "downloads": 503,
@@ -2295,7 +2227,7 @@
     "dependencies": [],
     "rootDeployments": 1,
     "dependencyDeployments": 0,
-    "playerHours7d": 264
+    "playerHours7d": 265
    }
   }
  },
@@ -2303,502 +2235,502 @@
   {
    "modId": "629B2BA37EFFD577",
    "name": "WCS_Armaments",
-   "servers": 2516,
-   "players": 6085,
+   "servers": 2531,
+   "players": 8971,
    "versions": {},
    "globalRank": 1,
    "keywordRank": null,
-   "shareOfKeywordServers": 3.6676
+   "shareOfKeywordServers": 3.647
   },
   {
    "modId": "5D0551624969C92E",
    "name": "Zeliks Character",
-   "servers": 2016,
-   "players": 4201,
+   "servers": 2041,
+   "players": 6622,
    "versions": {},
    "globalRank": 2,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.9388
+   "shareOfKeywordServers": 2.9409
   },
   {
    "modId": "5E389BB9F58B79A6",
    "name": "WCS_SpaceCore",
-   "servers": 1967,
-   "players": 5447,
+   "servers": 1978,
+   "players": 7993,
    "versions": {},
    "globalRank": 3,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.8673
+   "shareOfKeywordServers": 2.8501
   },
   {
    "modId": "606B100247F5C709",
    "name": "Bacon Loadout Editor",
-   "servers": 1929,
-   "players": 2990,
+   "servers": 1951,
+   "players": 4731,
    "versions": {},
    "globalRank": 4,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.812
+   "shareOfKeywordServers": 2.8112
   },
   {
    "modId": "65AD7D0D9941A380",
    "name": "ACE Core Dev",
-   "servers": 1883,
-   "players": 5336,
+   "servers": 1912,
+   "players": 8161,
    "versions": {},
    "globalRank": 5,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.7449
+   "shareOfKeywordServers": 2.755
   },
   {
    "modId": "5ABD0CB57F7E9EB1",
    "name": "RIS Laser Attachments",
-   "servers": 1764,
-   "players": 3435,
+   "servers": 1778,
+   "players": 5410,
    "versions": {},
    "globalRank": 6,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.5714
+   "shareOfKeywordServers": 2.562
   },
   {
    "modId": "687CD82F6E41D627",
    "name": "Attachment Framework-Core",
-   "servers": 1731,
-   "players": 3820,
+   "servers": 1752,
+   "players": 5850,
    "versions": {},
    "globalRank": 7,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.5233
+   "shareOfKeywordServers": 2.5245
   },
   {
    "modId": "645F08FA9E7CDEDE",
    "name": "Attachment Framework",
-   "servers": 1725,
-   "players": 3797,
+   "servers": 1745,
+   "players": 5821,
    "versions": {},
    "globalRank": 8,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.5146
+   "shareOfKeywordServers": 2.5144
   },
   {
    "modId": "62CCD69DD17E4F2F",
    "name": "AKI_Core",
-   "servers": 1722,
-   "players": 5154,
+   "servers": 1734,
+   "players": 7602,
    "versions": {},
    "globalRank": 9,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.5102
+   "shareOfKeywordServers": 2.4986
   },
   {
    "modId": "65AD7C379CBD394D",
    "name": "ACE Carrying Dev",
-   "servers": 1606,
-   "players": 4948,
+   "servers": 1631,
+   "players": 7552,
    "versions": {},
    "globalRank": 10,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.3411
+   "shareOfKeywordServers": 2.3501
   },
   {
    "modId": "5AB301290317994A",
    "name": "Bacon Suppressors",
-   "servers": 1539,
-   "players": 3166,
+   "servers": 1548,
+   "players": 4920,
    "versions": {},
    "globalRank": 11,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.2434
-  },
-  {
-   "modId": "1337C0DE5DABBEEF",
-   "name": "RHS - Content Pack 01",
-   "servers": 1526,
-   "players": 3468,
-   "versions": {},
-   "globalRank": 12,
-   "keywordRank": null,
-   "shareOfKeywordServers": 2.2245
+   "shareOfKeywordServers": 2.2305
   },
   {
    "modId": "BADC0DEDABBEDA5E",
    "name": "RHS - Content Pack 02",
-   "servers": 1526,
-   "players": 3468,
+   "servers": 1544,
+   "players": 4921,
+   "versions": {},
+   "globalRank": 12,
+   "keywordRank": null,
+   "shareOfKeywordServers": 2.2248
+  },
+  {
+   "modId": "1337C0DE5DABBEEF",
+   "name": "RHS - Content Pack 01",
+   "servers": 1543,
+   "players": 4919,
    "versions": {},
    "globalRank": 13,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.2245
+   "shareOfKeywordServers": 2.2233
   },
   {
    "modId": "595F2BF2F44836FB",
    "name": "RHS - Status Quo",
-   "servers": 1525,
-   "players": 3467,
+   "servers": 1541,
+   "players": 4917,
    "versions": {},
    "globalRank": 14,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.223
+   "shareOfKeywordServers": 2.2205
   },
   {
    "modId": "612F512CD4CB21D5",
    "name": "WCS_Earplugs",
-   "servers": 1485,
-   "players": 3833,
+   "servers": 1509,
+   "players": 5876,
    "versions": {},
    "globalRank": 15,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.1647
+   "shareOfKeywordServers": 2.1744
   },
   {
    "modId": "6586079789278413",
    "name": "ACE Medical Core Dev",
-   "servers": 1442,
-   "players": 3938,
+   "servers": 1459,
+   "players": 5607,
    "versions": {},
    "globalRank": 16,
    "keywordRank": null,
-   "shareOfKeywordServers": 2.102
+   "shareOfKeywordServers": 2.1023
   },
   {
    "modId": "62F364B35E9B51B0",
    "name": "Wirecutters 2",
-   "servers": 1349,
-   "players": 3205,
+   "servers": 1356,
+   "players": 5010,
    "versions": {},
    "globalRank": 17,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.9665
+   "shareOfKeywordServers": 1.9539
   },
   {
    "modId": "5AAAC70D754245DD",
    "name": "Server Admin Tools",
-   "servers": 1319,
-   "players": 2766,
+   "servers": 1329,
+   "players": 4510,
    "versions": {},
    "globalRank": 18,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.9227
+   "shareOfKeywordServers": 1.915
   },
   {
    "modId": "6273146ADFE8241D",
    "name": "WCS_AH-6M",
-   "servers": 1299,
-   "players": 3839,
+   "servers": 1312,
+   "players": 5675,
    "versions": {},
    "globalRank": 19,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.8936
+   "shareOfKeywordServers": 1.8905
   },
   {
    "modId": "65DACC64CE785B6C",
    "name": "GRS - Dev Framework",
-   "servers": 1286,
-   "players": 1137,
+   "servers": 1300,
+   "players": 2092,
    "versions": {},
    "globalRank": 20,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.8746
-  },
-  {
-   "modId": "64EE818E08AFCF94",
-   "name": "MFD Framework",
-   "servers": 1279,
-   "players": 1620,
-   "versions": {},
-   "globalRank": 21,
-   "keywordRank": null,
-   "shareOfKeywordServers": 1.8644
+   "shareOfKeywordServers": 1.8732
   },
   {
    "modId": "64722DADC53CB75E",
    "name": "NV-System",
-   "servers": 1273,
-   "players": 3191,
+   "servers": 1297,
+   "players": 4649,
+   "versions": {},
+   "globalRank": 21,
+   "keywordRank": null,
+   "shareOfKeywordServers": 1.8689
+  },
+  {
+   "modId": "64EE818E08AFCF94",
+   "name": "MFD Framework",
+   "servers": 1293,
+   "players": 2610,
    "versions": {},
    "globalRank": 22,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.8557
+   "shareOfKeywordServers": 1.8631
   },
   {
    "modId": "5965550F24A0C152",
    "name": "Where Am I",
-   "servers": 1257,
-   "players": 2450,
+   "servers": 1271,
+   "players": 3850,
    "versions": {},
    "globalRank": 23,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.8324
+   "shareOfKeywordServers": 1.8314
   },
   {
    "modId": "657B064AE0E231DF",
    "name": "GRS - Patches",
-   "servers": 1256,
-   "players": 1115,
+   "servers": 1269,
+   "players": 2038,
    "versions": {},
    "globalRank": 24,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.8309
+   "shareOfKeywordServers": 1.8285
   },
   {
    "modId": "5994AD5A9F33BE57",
    "name": "Game Master FX",
-   "servers": 1254,
-   "players": 1034,
+   "servers": 1268,
+   "players": 2044,
    "versions": {},
    "globalRank": 25,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.828
+   "shareOfKeywordServers": 1.8271
   },
   {
    "modId": "65AD7C249E4ECDFB",
    "name": "ACE Captives Dev",
-   "servers": 1234,
-   "players": 2831,
+   "servers": 1243,
+   "players": 4438,
    "versions": {},
    "globalRank": 26,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.7988
+   "shareOfKeywordServers": 1.7911
   },
   {
    "modId": "65AD7D4F994EA327",
    "name": "ACE Medical Circulation Dev",
-   "servers": 1224,
-   "players": 2607,
+   "servers": 1239,
+   "players": 3748,
    "versions": {},
    "globalRank": 27,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.7843
+   "shareOfKeywordServers": 1.7853
   },
   {
    "modId": "5B0D1E4380971EBD",
    "name": "COALITION Squad Interface",
-   "servers": 1191,
-   "players": 2726,
+   "servers": 1211,
+   "players": 4193,
    "versions": {},
    "globalRank": 28,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.7362
+   "shareOfKeywordServers": 1.745
   },
   {
    "modId": "6515672F96701110",
    "name": "GRS - Essentials",
-   "servers": 1143,
-   "players": 1103,
+   "servers": 1158,
+   "players": 2013,
    "versions": {},
    "globalRank": 29,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.6662
+   "shareOfKeywordServers": 1.6686
   },
   {
    "modId": "6632F94B46173164",
    "name": "Rayzi Utils",
-   "servers": 1140,
-   "players": 2608,
+   "servers": 1150,
+   "players": 3967,
    "versions": {},
    "globalRank": 30,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.6618
+   "shareOfKeywordServers": 1.6571
   },
   {
    "modId": "6738DB574AAA1CB4",
    "name": "Advanced Zeroing System",
-   "servers": 1122,
-   "players": 2494,
+   "servers": 1132,
+   "players": 3817,
    "versions": {},
    "globalRank": 31,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.6356
+   "shareOfKeywordServers": 1.6311
   },
   {
    "modId": "5C9758250C8C56F1",
    "name": "Bon Action Animations",
-   "servers": 1111,
-   "players": 2269,
+   "servers": 1126,
+   "players": 3766,
    "versions": {},
    "globalRank": 32,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.6195
+   "shareOfKeywordServers": 1.6225
   },
   {
    "modId": "651834C8D77BF86B",
    "name": "GRS - Modular Vests & Rigs",
-   "servers": 1103,
-   "players": 1074,
+   "servers": 1120,
+   "players": 1960,
    "versions": {},
    "globalRank": 33,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.6079
+   "shareOfKeywordServers": 1.6138
   },
   {
    "modId": "65183608D6DA5728",
    "name": "GRS - Belts & Bags & Droplegs",
-   "servers": 1100,
-   "players": 1100,
+   "servers": 1113,
+   "players": 1990,
    "versions": {},
    "globalRank": 34,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.6035
-  },
-  {
-   "modId": "5964E0B3BB7410CE",
-   "name": "Game Master Enhanced",
-   "servers": 1098,
-   "players": 964,
-   "versions": {},
-   "globalRank": 35,
-   "keywordRank": null,
-   "shareOfKeywordServers": 1.6006
-  },
-  {
-   "modId": "65AD7CE59E8DB349",
-   "name": "ACE Trenches Dev",
-   "servers": 1088,
-   "players": 3736,
-   "versions": {},
-   "globalRank": 36,
-   "keywordRank": null,
-   "shareOfKeywordServers": 1.586
-  },
-  {
-   "modId": "5F268647F8A1A1F4",
-   "name": "CRX Enfusion A.I.",
-   "servers": 1088,
-   "players": 511,
-   "versions": {},
-   "globalRank": 37,
-   "keywordRank": null,
-   "shareOfKeywordServers": 1.586
+   "shareOfKeywordServers": 1.6037
   },
   {
    "modId": "65157D09F042428A",
    "name": "GRS - Apparel",
-   "servers": 1087,
-   "players": 1006,
+   "servers": 1104,
+   "players": 1768,
+   "versions": {},
+   "globalRank": 35,
+   "keywordRank": null,
+   "shareOfKeywordServers": 1.5908
+  },
+  {
+   "modId": "5964E0B3BB7410CE",
+   "name": "Game Master Enhanced",
+   "servers": 1104,
+   "players": 1683,
+   "versions": {},
+   "globalRank": 36,
+   "keywordRank": null,
+   "shareOfKeywordServers": 1.5908
+  },
+  {
+   "modId": "65AD7CE59E8DB349",
+   "name": "ACE Trenches Dev",
+   "servers": 1103,
+   "players": 5439,
+   "versions": {},
+   "globalRank": 37,
+   "keywordRank": null,
+   "shareOfKeywordServers": 1.5893
+  },
+  {
+   "modId": "5F268647F8A1A1F4",
+   "name": "CRX Enfusion A.I.",
+   "servers": 1098,
+   "players": 1122,
    "versions": {},
    "globalRank": 38,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.5845
+   "shareOfKeywordServers": 1.5821
   },
   {
    "modId": "65B343F799FB521B",
    "name": "ACE Medical Hitzones Dev",
-   "servers": 1080,
-   "players": 2874,
+   "servers": 1093,
+   "players": 4149,
    "versions": {},
    "globalRank": 39,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.5743
+   "shareOfKeywordServers": 1.5749
   },
   {
    "modId": "6A3CCEC67529CE12",
    "name": "Nested Attachments - Core",
-   "servers": 1074,
-   "players": 2459,
+   "servers": 1083,
+   "players": 3752,
    "versions": {},
    "globalRank": 40,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.5656
-  },
-  {
-   "modId": "631C3C1AEE9C90BC",
-   "name": "WCS_Sounds",
-   "servers": 1072,
-   "players": 4374,
-   "versions": {},
-   "globalRank": 41,
-   "keywordRank": null,
-   "shareOfKeywordServers": 1.5627
-  },
-  {
-   "modId": "6A46D7D65A7A5C9A",
-   "name": "Nested Attachments - Content",
-   "servers": 1070,
-   "players": 2459,
-   "versions": {},
-   "globalRank": 42,
-   "keywordRank": null,
-   "shareOfKeywordServers": 1.5598
+   "shareOfKeywordServers": 1.5605
   },
   {
    "modId": "61ECB5EFAA346151",
    "name": "TacticalAnimationOverhaul TEST",
-   "servers": 1069,
-   "players": 3452,
+   "servers": 1080,
+   "players": 5036,
+   "versions": {},
+   "globalRank": 41,
+   "keywordRank": null,
+   "shareOfKeywordServers": 1.5562
+  },
+  {
+   "modId": "6A46D7D65A7A5C9A",
+   "name": "Nested Attachments - Content",
+   "servers": 1080,
+   "players": 3751,
+   "versions": {},
+   "globalRank": 42,
+   "keywordRank": null,
+   "shareOfKeywordServers": 1.5562
+  },
+  {
+   "modId": "631C3C1AEE9C90BC",
+   "name": "WCS_Sounds",
+   "servers": 1073,
+   "players": 6015,
    "versions": {},
    "globalRank": 43,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.5583
+   "shareOfKeywordServers": 1.5461
   },
   {
    "modId": "628F720BC527C143",
    "name": "Rayzis Optics",
-   "servers": 1062,
-   "players": 2468,
+   "servers": 1072,
+   "players": 3764,
    "versions": {},
    "globalRank": 44,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.5481
+   "shareOfKeywordServers": 1.5447
   },
   {
    "modId": "5C721177A220B42F",
    "name": "WCS_JLTV",
-   "servers": 1047,
-   "players": 3951,
+   "servers": 1055,
+   "players": 5377,
    "versions": {},
    "globalRank": 45,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.5262
+   "shareOfKeywordServers": 1.5202
   },
   {
    "modId": "671F73D99978B4F2",
    "name": "ACE Medical Breathing Dev",
-   "servers": 1008,
-   "players": 1777,
+   "servers": 1027,
+   "players": 2756,
    "versions": {},
    "globalRank": 46,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.4694
+   "shareOfKeywordServers": 1.4798
   },
   {
    "modId": "65AD7BCC9F6B3B4E",
    "name": "ACE Chopping Dev",
-   "servers": 997,
-   "players": 3677,
+   "servers": 1008,
+   "players": 5499,
    "versions": {},
    "globalRank": 47,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.4534
+   "shareOfKeywordServers": 1.4524
   },
   {
    "modId": "68F006D910E7546F",
    "name": "WCS_Weapon_Scripts",
-   "servers": 982,
-   "players": 4347,
+   "servers": 980,
+   "players": 5928,
    "versions": {},
    "globalRank": 48,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.4315
+   "shareOfKeywordServers": 1.4121
   },
   {
    "modId": "615806DC6C57AF02",
    "name": "WCS_NATO",
-   "servers": 951,
-   "players": 4326,
+   "servers": 949,
+   "players": 5896,
    "versions": {},
    "globalRank": 49,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.3863
+   "shareOfKeywordServers": 1.3674
   },
   {
    "modId": "615818DA7C0343FD",
    "name": "WCS_RU",
-   "servers": 951,
-   "players": 4326,
+   "servers": 949,
+   "players": 5896,
    "versions": {},
    "globalRank": 50,
    "keywordRank": null,
-   "shareOfKeywordServers": 1.3863
+   "shareOfKeywordServers": 1.3674
   }
  ],
  "dependents": {
@@ -2806,18 +2738,9 @@
   "heading": "Built on Project Outbreak Zombies",
   "top": 5,
   "discoveryMethod": "Pulled live every run from ArmaHQ's own Workshop dependency index (armahq.com's per-mod \"Required By\" data, api/workshop/dependents/{modId}): every mod ArmaHQ currently sees declaring this one as a Workshop dependency, not a keyword search. First-party Project Outbreak add-ons are dropped from this list since they already have their own section above; download, subscriber and server numbers for the rest are refreshed from ReforgerMods.net every run.",
-  "totalDependents": 83,
-  "communityDependents": 70,
+  "totalDependents": 84,
+  "communityDependents": 71,
   "items": [
-   {
-    "modId": "69E9008311FE5D71",
-    "name": "FM ExtractionSurvival",
-    "author": "FriendlyModder",
-    "downloads": 8947,
-    "subscribers": 1,
-    "servers": 8,
-    "players": 1
-   },
    {
     "modId": "1B5FCEE430AB92C9",
     "name": "COC Vehicle Limiter - Everdead",
@@ -2825,7 +2748,7 @@
     "downloads": 5631,
     "subscribers": 0,
     "servers": 5,
-    "players": 41
+    "players": 69
    },
    {
     "modId": "6A75401F21641816",
@@ -2833,14 +2756,14 @@
     "author": "bobanator",
     "downloads": 2515,
     "subscribers": 0,
-    "servers": 2,
-    "players": 1
+    "servers": 1,
+    "players": 0
    },
    {
     "modId": "6A321B862BAC2DB1",
     "name": "FM Survival",
     "author": "FriendlyModder",
-    "downloads": 2498,
+    "downloads": 2499,
     "subscribers": 0,
     "servers": 4,
     "players": 0
@@ -2852,16 +2775,16 @@
     "downloads": 2022,
     "subscribers": 0,
     "servers": 3,
-    "players": 0
+    "players": 1
    },
    {
     "modId": "6A1215A3E0B64EF3",
     "name": "RENEGADE CORE AI _ ANTI CHEAT",
     "author": "Lyle Stanfield",
-    "downloads": 2010,
+    "downloads": 2012,
     "subscribers": 0,
     "servers": 2,
-    "players": 1
+    "players": 4
    },
    {
     "modId": "6A643EF541E3B13F",
@@ -2878,8 +2801,8 @@
     "author": "Project Outbreak",
     "downloads": 1726,
     "subscribers": 0,
-    "servers": 13,
-    "players": 3
+    "servers": 12,
+    "players": 4
    },
    {
     "modId": "69F40C1DEE4F1A84",
@@ -2888,7 +2811,7 @@
     "downloads": 1148,
     "subscribers": 0,
     "servers": 2,
-    "players": 1
+    "players": 4
    },
    {
     "modId": "698F32813ABD79B5",
@@ -2896,8 +2819,8 @@
     "author": "fl_oz-3d4783bb454d6ac7",
     "downloads": 1137,
     "subscribers": 0,
-    "servers": 13,
-    "players": 37
+    "servers": 14,
+    "players": 43
    },
    {
     "modId": "6A7B44B5FD584A1E",
@@ -2915,7 +2838,7 @@
     "downloads": 781,
     "subscribers": 0,
     "servers": 2,
-    "players": 0
+    "players": 2
    },
    {
     "modId": "69953392916E6F36",
@@ -2924,7 +2847,7 @@
     "downloads": 602,
     "subscribers": 0,
     "servers": 2,
-    "players": 1
+    "players": 4
    },
    {
     "modId": "51623B6B6D4CAE21",
@@ -2933,7 +2856,7 @@
     "downloads": 597,
     "subscribers": 0,
     "servers": 4,
-    "players": 0
+    "players": 2
    },
    {
     "modId": "6A9E2C41D7B35F4D",
@@ -2951,7 +2874,7 @@
     "downloads": 446,
     "subscribers": 0,
     "servers": 2,
-    "players": 1
+    "players": 2
    },
    {
     "modId": "36748FEF193B4CF2",
@@ -2960,7 +2883,7 @@
     "downloads": 392,
     "subscribers": 0,
     "servers": 1,
-    "players": 0
+    "players": 4
    },
    {
     "modId": "B68570A5AA3E86A4",
@@ -3050,7 +2973,7 @@
     "downloads": 167,
     "subscribers": 0,
     "servers": 1,
-    "players": 0
+    "players": 4
    },
    {
     "modId": "6A96D42882595794",
@@ -3077,7 +3000,7 @@
     "downloads": 153,
     "subscribers": 0,
     "servers": 2,
-    "players": 27
+    "players": 29
    },
    {
     "modId": "809ACB4B3A820D1A",
@@ -3101,7 +3024,7 @@
     "modId": "D193F7711545CDFD",
     "name": "BlackReign - Z Audio Fix",
     "author": "OgyNeo",
-    "downloads": 137,
+    "downloads": 138,
     "subscribers": 0,
     "servers": 1,
     "players": 0
@@ -3137,10 +3060,10 @@
     "modId": "688483B38D5BE844",
     "name": "Cold Raiders Kolguyev",
     "author": "iRON79",
-    "downloads": 97,
+    "downloads": 98,
     "subscribers": 0,
     "servers": 1,
-    "players": 0
+    "players": 1
    },
    {
     "modId": "64D54866FF88CE27",
@@ -3152,13 +3075,22 @@
     "players": 0
    },
    {
+    "modId": "41FD8F66E8C078BE",
+    "name": "Armadayz Loot Addon",
+    "author": "Quixy",
+    "downloads": 82,
+    "subscribers": 0,
+    "servers": 1,
+    "players": 1
+   },
+   {
     "modId": "E494D3383D664943",
     "name": "Project APOC Valhalla",
     "author": "SevasTra",
     "downloads": 82,
     "subscribers": 0,
     "servers": 2,
-    "players": 0
+    "players": 1
    },
    {
     "modId": "6A6CDD741429914E",
@@ -3167,7 +3099,7 @@
     "downloads": 72,
     "subscribers": 0,
     "servers": 2,
-    "players": 0
+    "players": 2
    },
    {
     "modId": "6ADCB694F6496BEA",
@@ -3176,7 +3108,7 @@
     "downloads": 46,
     "subscribers": 0,
     "servers": 2,
-    "players": 1
+    "players": 2
    },
    {
     "modId": "6B070D5F67FEC12A",
@@ -3185,7 +3117,7 @@
     "downloads": 41,
     "subscribers": 0,
     "servers": 2,
-    "players": 5
+    "players": 8
    },
    {
     "modId": "6AD6C7789ED030A8",
@@ -3229,8 +3161,8 @@
     "author": "xhj.",
     "downloads": 26,
     "subscribers": 0,
-    "servers": 2,
-    "players": 1
+    "servers": 1,
+    "players": 0
    },
    {
     "modId": "6963186DB70C6E3D",
@@ -3247,8 +3179,8 @@
     "author": "Richard ''Beebo'' Russell",
     "downloads": 18,
     "subscribers": 0,
-    "servers": 2,
-    "players": 1
+    "servers": 1,
+    "players": 0
    },
    {
     "modId": "9EA38448D14F409A",
@@ -3275,7 +3207,7 @@
     "downloads": 12,
     "subscribers": 0,
     "servers": 2,
-    "players": 5
+    "players": 8
    },
    {
     "modId": "6AF34D42C3D7D76C",
@@ -3302,16 +3234,7 @@
     "downloads": 9,
     "subscribers": 0,
     "servers": 1,
-    "players": 0
-   },
-   {
-    "modId": "C4F0D5733D874119",
-    "name": "Black Tide - Everon",
-    "author": "pmc_william",
-    "downloads": 8,
-    "subscribers": 0,
-    "servers": 1,
-    "players": 0
+    "players": 2
    },
    {
     "modId": "6B0A2E03A5C1D7E9",
@@ -3320,7 +3243,7 @@
     "downloads": 8,
     "subscribers": 0,
     "servers": 2,
-    "players": 27
+    "players": 29
    },
    {
     "modId": "6B0B312AA03F6E36",
@@ -3359,6 +3282,15 @@
     "players": 0
    },
    {
+    "modId": "6B1ACC641FB24799",
+    "name": "DOOM - Core 1.1",
+    "author": "THE_TING_GOES_SKRRRAHH",
+    "downloads": 2,
+    "subscribers": 0,
+    "servers": 1,
+    "players": 3
+   },
+   {
     "modId": "795D55AB67CEBD87",
     "name": "The Box",
     "author": "StormyStorm-00",
@@ -3386,15 +3318,6 @@
     "players": 0
    },
    {
-    "modId": "82294E17BC66ED17",
-    "name": "Reanimate Zone",
-    "author": "D3N4",
-    "downloads": 1,
-    "subscribers": 0,
-    "servers": 1,
-    "players": 0
-   },
-   {
     "modId": "6B1251A3BDB186F0",
     "name": "The Forge - Outbreak",
     "author": "jack_dmt",
@@ -3404,22 +3327,22 @@
     "players": 0
    },
    {
-    "modId": "41FD8F66E8C078BE",
-    "name": "Armadayz Loot Addon",
-    "author": "Quixy",
-    "downloads": 0,
-    "subscribers": 0,
-    "servers": 0,
-    "players": 0
-   },
-   {
-    "modId": "6B1ACC641FB24799",
-    "name": "DOOM - Core 1.1",
-    "author": "THE_TING_GOES_SKRRRAHH",
+    "modId": "6B231524AFFE7A06",
+    "name": "ArmaDayz Starter Gear",
+    "author": "jrminate",
     "downloads": 0,
     "subscribers": 0,
     "servers": 1,
     "players": 1
+   },
+   {
+    "modId": "C4F0D5733D874119",
+    "name": "Black Tide - Everon",
+    "author": "pmc_william",
+    "downloads": 0,
+    "subscribers": 0,
+    "servers": 0,
+    "players": 0
    },
    {
     "modId": "8E81C4E6673B9748",
@@ -3431,12 +3354,30 @@
     "players": 0
    },
    {
+    "modId": "69E9008311FE5D71",
+    "name": "FM ExtractionSurvival",
+    "author": "FriendlyModder",
+    "downloads": 0,
+    "subscribers": 1,
+    "servers": 0,
+    "players": 0
+   },
+   {
     "modId": "6B043B6BD8B8EFD5",
     "name": "P.O Deadbay for CHMA",
     "author": "EppsiPepsi",
     "downloads": 0,
     "subscribers": 0,
     "servers": 1,
+    "players": 0
+   },
+   {
+    "modId": "82294E17BC66ED17",
+    "name": "Reanimate Zone",
+    "author": "D3N4",
+    "downloads": 0,
+    "subscribers": 0,
+    "servers": 0,
     "players": 0
    }
   ]
