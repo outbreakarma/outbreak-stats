@@ -218,21 +218,30 @@ def _axis_number(text: str) -> float:
 
 
 def _day_label(label: str, today: dt.date) -> dt.date:
-    """'18 Sept' -> the most recent such date on or before today (the page omits the year)."""
+    """'18 Sept' -> the most recent such date on or before today+1d (the page omits the year)."""
     day, month = htmllib.unescape(label).split()[:2]
-    candidate = dt.date(today.year, MONTHS[month[:3].lower()], int(day))
-    return candidate if candidate <= today else candidate.replace(year=today.year - 1)
+    day_num, month_num = int(day), MONTHS[month[:3].lower()]
+    limit = today + dt.timedelta(days=1)
+    for year in (limit.year, limit.year - 1):
+        try:
+            candidate = dt.date(year, month_num, day_num)
+        except ValueError:
+            continue
+        if candidate <= limit:
+            return candidate
+    raise ValueError(f"could not resolve day label {label!r} relative to {today}")
 
 
 def parse_reforgermods_series(page: str, today: dt.date) -> dict[str, dict[dt.datetime, int]]:
     """Hourly {'servers': {hour: n}, 'players': {hour: n}} from a reforgermods.net mod page.
 
-    The page draws each series as an SVG path (one vertex per hourly observation, x spread over
-    the window, y on a 0-200 box scaled to the first y-axis label) and lists a daily table under
+    The page draws each series as an SVG path (one vertex per observation, x spread over the
+    window, y on a 0-200 box scaled to the first y-axis label) and lists a daily table under
     it (last, peak, low and observation count per UTC day). The table is what makes this safe:
     observation counts assign each vertex to its day, full 24-observation days fix the x-to-hour
-    scale, and every reconstructed day must reproduce the table's last, peak and low values.
-    Any mismatch raises, so a redesign of the page drops the backfill instead of corrupting it.
+    scale, and every reconstructed day's observations must reproduce the table's last, peak and
+    low values. Any mismatch raises, so a redesign of the page drops the backfill instead of
+    corrupting it.
     """
     out: dict[str, dict[dt.datetime, int]] = {}
     for fig in FIGURE_RE.findall(page):
@@ -252,7 +261,6 @@ def parse_reforgermods_series(page: str, today: dt.date) -> dict[str, dict[dt.da
         if sum(counts) != len(verts):
             raise ValueError(f"{key}: {len(verts)} vertices but the daily table counts {sum(counts)}")
         dates = [_day_label(d[0], today) for d in days]
-        vert_dates = [dates[i] for i, n in enumerate(counts) for _ in range(n)]
 
         # Fit x = a + b*hours on full days, where the k-th observation of the day is hour k.
         epoch = dt.datetime.combine(dates[0], dt.time(), dt.timezone.utc)
@@ -269,24 +277,50 @@ def parse_reforgermods_series(page: str, today: dt.date) -> dict[str, dict[dt.da
             raise ValueError(f"{key}: no full day to fix the time scale")
         mh = sum(h for h, _ in known) / len(known)
         mx = sum(x for _, x in known) / len(known)
-        b = sum((h - mh) * (x - mx) for h, x in known) / sum((h - mh) ** 2 for h, _ in known)
+        denom = sum((h - mh) ** 2 for h, _ in known)
+        if denom <= 0:
+            raise ValueError(f"{key}: degenerate time scale")
+        b = sum((h - mh) * (x - mx) for h, x in known) / denom
+        if b <= 0:
+            raise ValueError(f"{key}: non-positive time scale ({b})")
         a = mx - b * mh
 
         series: dict[dt.datetime, int] = {}
         tol = max(0, math.ceil(ymax / 4000))
-        last_hour = None
-        for (x, y), day in zip(verts, vert_dates):
-            hour = epoch + round((x - a) / b) * HOUR
-            if hour.date() != day or (last_hour is not None and hour <= last_hour):
-                raise ValueError(f"{key}: vertex at x={x} does not land in its own day ({hour} vs {day})")
-            last_hour = hour
-            series[hour] = max(0, round((200 - y) / 200 * ymax))
-        start = 0
-        for d, day in zip(days, dates):
-            vals = [series[h] for h in sorted(series) if h.date() == day]
+        prev_x = None
+        idx = 0
+        for d, day, n in zip(days, dates, counts):
+            day_start = dt.datetime.combine(day, dt.time(), dt.timezone.utc)
+            day_base = (day_start - epoch) / HOUR
+            day_vals = []
+            for x, y in verts[idx : idx + n]:
+                if prev_x is not None and x < prev_x:
+                    raise ValueError(f"{key}: non-monotonic x ({x} < {prev_x}) on {day}")
+                prev_x = x
+                h_in_day = (x - a) / b - day_base
+                if not (-0.5 <= h_in_day < 24.5):
+                    raise ValueError(f"{key}: vertex at x={x} falls outside {day} (h={h_in_day:.2f})")
+                val = max(0, round((200 - y) / 200 * ymax))
+                day_vals.append(val)
+                # Regular hourly samples sit within +/-0.15h of integer hours; floor(h + 0.25)
+                # keeps them on their hour while assigning off-schedule recovery samples (e.g.
+                # :35 right after an outage) to their own UTC hour instead of colliding with
+                # the next hour. If two observations still fall in one hour, the later one wins
+                # while raw day_vals still validate against the daily table below.
+                slot = min(23, max(0, math.floor(h_in_day + 0.25)))
+                series[day_start + slot * HOUR] = val
+            idx += n
             want_last, want_peak, want_low = (int(_axis_number(v)) for v in d[1:4])
-            if abs(vals[-1] - want_last) > tol or abs(max(vals) - want_peak) > tol or abs(min(vals) - want_low) > tol:
-                raise ValueError(f"{key}: {day} reconstructs {vals[-1]}/{max(vals)}/{min(vals)}, table says {want_last}/{want_peak}/{want_low}")
+            if (
+                not day_vals
+                or abs(day_vals[-1] - want_last) > tol
+                or abs(max(day_vals) - want_peak) > tol
+                or abs(min(day_vals) - want_low) > tol
+            ):
+                raise ValueError(
+                    f"{key}: {day} reconstructs {day_vals[-1]}/{max(day_vals)}/{min(day_vals)}, "
+                    f"table says {want_last}/{want_peak}/{want_low}"
+                )
         out[key] = series
     if "servers" not in out:
         raise ValueError("no servers series on the page")
